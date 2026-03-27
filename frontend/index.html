@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FinAI Mentor</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+    /* 🌌 Background */
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #000000, #1a1a1a);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+
+    /* 💎 Main Card */
+    .container {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(15px);
+        padding: 40px;
+        border-radius: 20px;
+        width: 350px;
+        box-shadow: 0 0 30px rgba(255, 255, 0, 0.2);
+        text-align: center;
+        transition: 0.3s;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    .container:hover {
+        transform: scale(1.02);
+        box-shadow: 0 0 40px rgba(255, 255, 0, 0.4);
+    }
+
+    /* 🧠 Title */
+    h2 {
+        color: #ffd700;
+        margin-bottom: 20px;
+        letter-spacing: 1px;
+    }
+
+    /* ✏️ Inputs */
+    input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 10px;
+        outline: none;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    input::placeholder {
+        color: #ccc;
+    }
+
+    input:focus {
+        border: 1px solid #ffd700;
+        box-shadow: 0 0 10px #ffd700;
+    }
+
+    /* 🚀 Button */
+    button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(45deg, #ffd700, #ffcc00);
+        color: black;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 20px #ffd700;
+    }
+
+    /* 📊 Result */
+    #result {
+        margin-top: 20px;
+        font-size: 16px;
+        color: #00ffcc;
+        text-shadow: 0 0 10px rgba(0,255,200,0.5);
+    }
+
+    /* ✨ Animation */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>FinAI Mentor 💰</h2>
+
+    <input id="age" placeholder="Age">
+    <input id="salary" placeholder="Salary">
+    <input id="expenses" placeholder="Expenses">
+    <input id="savings" placeholder="Savings">
+    <input id="debt" placeholder="Debt">
+
+    <button onclick="analyze()">Analyze 🚀</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
